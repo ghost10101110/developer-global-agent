@@ -1,0 +1,165 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-18T00:00:00Z",
+  "loading_strategy": {
+    "always_load": [
+      "technical/architecture_overview.md",
+      "design/multi_agent_patterns.md"
+    ],
+    "on_demand": [
+      "technical/integrations/*",
+      "technical/troubleshooting.md",
+      "technical/changelog.md",
+      "design/design_decisions.md",
+      "design/workflow_patterns.md",
+      "design/agent_template.md",
+      "design/best_practices.md",
+      "solutions/*"
+    ],
+    "cache_ttl": {
+      "technical/architecture_overview.md": 3600,
+      "technical/code_patterns.md": 3600,
+      "technical/integrations/*": 1800,
+      "design/*": 3600,
+      "solutions/*": 1800
+    }
+  },
+  "files": {
+    "technical": {
+      "architecture_overview": {
+        "path": "technical/architecture_overview.md",
+        "description": "System architecture, multi-agent design, data flow, and integration points",
+        "keywords": ["architecture", "design", "data flow", "multi-agent", "integration"],
+        "size_kb": 15,
+        "load": "always"
+      },
+      "code_patterns": {
+        "path": "technical/code_patterns.md",
+        "description": "Python coding standards, conventions, patterns, error handling, logging, and testing",
+        "keywords": ["python", "standards", "conventions", "patterns", "coding"],
+        "size_kb": 12,
+        "load": "on_demand"
+      },
+      "integrations": {
+        "gmail_integration": {
+          "path": "technical/integrations/gmail_integration.md",
+          "description": "Gmail API integration with OAuth2, email collection, parsing, and deduplication",
+          "keywords": ["gmail", "oauth2", "email", "authentication", "api"],
+          "size_kb": 10,
+          "load": "on_demand"
+        },
+        "instagram_integration": {
+          "path": "technical/integrations/instagram_integration.md",
+          "description": "Instagram Graph API and scraping with dual-mode collection",
+          "keywords": ["instagram", "graph-api", "scraping", "social-media"],
+          "size_kb": 12,
+          "load": "on_demand"
+        },
+        "notion_integration": {
+          "path": "technical/integrations/notion_integration.md",
+          "description": "Notion API with database creation, batch export, and duplicate detection",
+          "keywords": ["notion", "api", "database", "export"],
+          "size_kb": 10,
+          "load": "on_demand"
+        },
+        "knowledge_base_manager": {
+          "path": "technical/integrations/knowledge_base_manager.md",
+          "description": "Knowledge base management system, JSON handling, and indexing",
+          "keywords": ["knowledge-base", "json", "indexing", "management"],
+          "size_kb": 8,
+          "load": "on_demand"
+        }
+      },
+      "troubleshooting": {
+        "path": "technical/troubleshooting.md",
+        "description": "Common errors, debugging guide, and solutions for all integrations",
+        "keywords": ["troubleshooting", "errors", "debugging", "solutions"],
+        "size_kb": 8,
+        "load": "on_demand"
+      },
+      "changelog": {
+        "path": "technical/changelog.md",
+        "description": "Version history, features added, bugs fixed, and changes made",
+        "keywords": ["changelog", "version", "history", "features"],
+        "size_kb": 5,
+        "load": "on_demand"
+      }
+    },
+    "design": {
+      "multi_agent_patterns": {
+        "path": "design/multi_agent_patterns.md",
+        "description": "Design patterns for multi-agent systems (Router, Onboarding Gate, Graceful Degradation, etc.)",
+        "keywords": ["patterns", "design", "architecture", "agents", "multi-agent"],
+        "size_kb": 20,
+        "load": "always"
+      },
+      "design_decisions": {
+        "path": "design/design_decisions.md",
+        "description": "Log of all major design decisions, rationales, trade-offs, and alternatives considered",
+        "keywords": ["decisions", "design", "rationale", "trade-offs", "architecture"],
+        "size_kb": 12,
+        "load": "on_demand"
+      },
+      "workflow_patterns": {
+        "path": "design/workflow_patterns.md",
+        "description": "Common agent workflows, interaction patterns, and orchestration strategies",
+        "keywords": ["workflow", "patterns", "orchestration", "interaction"],
+        "size_kb": 10,
+        "load": "on_demand"
+      },
+      "agent_template": {
+        "path": "design/agent_template.md",
+        "description": "Template for creating new agents with required sections and best practices",
+        "keywords": ["template", "agent", "scaffolding", "creation"],
+        "size_kb": 8,
+        "load": "on_demand"
+      },
+      "best_practices": {
+        "path": "design/best_practices.md",
+        "description": "Best practices for system design, API integration, and code organization",
+        "keywords": ["best-practices", "guidelines", "standards", "quality"],
+        "size_kb": 10,
+        "load": "on_demand"
+      }
+    },
+    "solutions": {
+      "index": {
+        "path": "solutions/_index.json",
+        "description": "Master index of all reusable solutions with metadata and statistics",
+        "keywords": ["solutions", "index", "database", "reusable"],
+        "size_kb": 15,
+        "load": "on_demand"
+      },
+      "search_index": {
+        "path": "solutions/_search_index.json",
+        "description": "Fast search index for solutions by keyword, API, use case, and complexity",
+        "keywords": ["search", "index", "solutions", "discovery"],
+        "size_kb": 8,
+        "load": "on_demand"
+      }
+    }
+  },
+  "search_index": {
+    "keywords": {
+      "gmail": ["technical/integrations/gmail_integration.md"],
+      "oauth2": ["technical/integrations/gmail_integration.md", "design/multi_agent_patterns.md"],
+      "email": ["technical/integrations/gmail_integration.md"],
+      "instagram": ["technical/integrations/instagram_integration.md"],
+      "notion": ["technical/integrations/notion_integration.md"],
+      "database": ["technical/integrations/notion_integration.md"],
+      "api": ["technical/integrations/gmail_integration.md", "technical/integrations/instagram_integration.md", "technical/integrations/notion_integration.md"],
+      "authentication": ["technical/integrations/gmail_integration.md", "design/multi_agent_patterns.md"],
+      "router": ["design/multi_agent_patterns.md"],
+      "patterns": ["design/multi_agent_patterns.md", "design/workflow_patterns.md"],
+      "architecture": ["technical/architecture_overview.md"],
+      "integration": ["technical/integrations/gmail_integration.md", "technical/integrations/instagram_integration.md", "technical/integrations/notion_integration.md"],
+      "error": ["technical/troubleshooting.md"],
+      "troubleshooting": ["technical/troubleshooting.md"],
+      "decisions": ["design/design_decisions.md"],
+      "workflow": ["design/workflow_patterns.md"],
+      "template": ["design/agent_template.md"],
+      "best-practices": ["design/best_practices.md"],
+      "solutions": ["solutions/_index.json", "solutions/_search_index.json"]
+    }
+  }
+}
