@@ -11,14 +11,106 @@
       "created_at": "2025-11-01T00:00:00Z",
       "last_accessed": "2025-12-18T00:00:00Z",
       "active": true,
-      "implementations": [],
+      "implementations": [
+        {
+          "solution_id": "gmail_oauth2_001",
+          "solution_name": "Gmail OAuth2 Email Collector",
+          "file_path": "src/integrations/gmail_api.py",
+          "lines": "1-497",
+          "implemented_at": "2025-11-20T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Newsletter state tracking integration",
+            "Deduplication via last_processed_date",
+            "HTML to text conversion"
+          ]
+        },
+        {
+          "solution_id": "notion_database_creator_001",
+          "solution_name": "Notion Database Creator & Exporter",
+          "file_path": "src/integrations/notion_inspirations.py",
+          "lines": "1-908",
+          "implemented_at": "2025-11-22T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Multi-content-type support (email, IG, YouTube)",
+            "Duplicate detection by title and source",
+            "Batch export optimization"
+          ]
+        },
+        {
+          "solution_id": "instagram_dual_mode_001",
+          "solution_name": "Instagram Dual-Mode Collector",
+          "file_path": "src/integrations/instagram_api.py",
+          "lines": "1-550",
+          "implemented_at": "2025-11-25T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Business Manager mode support",
+            "Engagement rate calculation",
+            "Media type filtering"
+          ]
+        },
+        {
+          "solution_id": "hybrid_ai_validator_001",
+          "solution_name": "Hybrid AI Content Validator",
+          "file_path": "src/utils/niche_validator.py",
+          "lines": "1-439",
+          "implemented_at": "2025-12-01T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Niche-specific keyword sets",
+            "Business value extraction",
+            "Content angle detection via Claude Haiku"
+          ]
+        },
+        {
+          "solution_id": "state_deduplication_001",
+          "solution_name": "State-Based Deduplication System",
+          "file_path": "src/utils/newsletter_state.py",
+          "lines": "1-268",
+          "implemented_at": "2025-11-20T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Per-sender state tracking",
+            "Subject history (last 5)",
+            "Total processed count tracking"
+          ]
+        },
+        {
+          "solution_id": "youtube_data_api_001",
+          "solution_name": "YouTube Data API Collector",
+          "file_path": "src/integrations/youtube_api.py",
+          "lines": "1-200",
+          "implemented_at": "2025-11-25T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "Channel lookup by username",
+            "Video statistics extraction",
+            "Published date filtering"
+          ]
+        },
+        {
+          "solution_id": "rss_feed_parser_001",
+          "solution_name": "RSS Feed Parser with HTML Cleanup",
+          "file_path": "src/integrations/rss_parser.py",
+          "lines": "1-180",
+          "implemented_at": "2025-11-25T00:00:00Z",
+          "status": "active",
+          "customizations": [
+            "HTML to text conversion",
+            "Feed validation",
+            "Content deduplication"
+          ]
+        }
+      ],
       "statistics": {
-        "total_implementations": 0,
-        "solution_reuses": 0,
+        "total_implementations": 7,
+        "solution_reuses": 7,
         "custom_implementations": 0,
-        "lines_of_code": 0,
-        "reused_lines_of_code": 0,
-        "reuse_percentage": 0
+        "lines_of_code": 3092,
+        "reused_lines_of_code": 2642,
+        "reuse_percentage": 85
       }
     }
   ]
