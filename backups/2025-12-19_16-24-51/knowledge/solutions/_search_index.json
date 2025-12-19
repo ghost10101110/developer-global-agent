@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "keywords": {
+    "gmail": ["gmail_oauth2_001"],
+    "oauth2": ["gmail_oauth2_001", "oauth2_flow_001"],
+    "email": ["gmail_oauth2_001"],
+    "authentication": ["gmail_oauth2_001", "oauth2_flow_001"],
+    "token": ["gmail_oauth2_001", "oauth2_flow_001"],
+    "refresh": ["oauth2_flow_001"],
+    "notion": ["notion_database_creator_001"],
+    "database": ["notion_database_creator_001"],
+    "export": ["notion_database_creator_001"],
+    "api": ["gmail_oauth2_001", "notion_database_creator_001", "instagram_dual_mode_001", "youtube_data_api_001"],
+    "instagram": ["instagram_dual_mode_001"],
+    "graph-api": ["instagram_dual_mode_001"],
+    "scraping": ["instagram_dual_mode_001"],
+    "social-media": ["instagram_dual_mode_001"],
+    "youtube": ["youtube_data_api_001"],
+    "video": ["youtube_data_api_001"],
+    "google": ["gmail_oauth2_001", "youtube_data_api_001"],
+    "ai": ["hybrid_ai_validator_001"],
+    "validation": ["hybrid_ai_validator_001"],
+    "cost-optimization": ["hybrid_ai_validator_001"],
+    "claude": ["hybrid_ai_validator_001"],
+    "deduplication": ["state_deduplication_001"],
+    "state": ["state_deduplication_001"],
+    "tracking": ["state_deduplication_001"],
+    "json": ["state_deduplication_001"],
+    "rss": ["rss_feed_parser_001"],
+    "feed": ["rss_feed_parser_001"],
+    "parser": ["rss_feed_parser_001"],
+    "beautifulsoup": ["rss_feed_parser_001"],
+    "rate-limit": ["rate_limiting_001", "instagram_dual_mode_001"],
+    "throttling": ["rate_limiting_001"],
+    "retry": ["rate_limiting_001"],
+    "error-handling": ["error_handling_001"],
+    "fallback": ["error_handling_001"],
+    "reliability": ["error_handling_001"],
+    "logging": ["error_handling_001"],
+    "batch": ["batch_operations_001"],
+    "progress": ["batch_operations_001"],
+    "performance": ["batch_operations_001"],
+    "api-limits": ["batch_operations_001"]
+  },
+  "by_api": {
+    "Gmail API": ["gmail_oauth2_001"],
+    "Notion API": ["notion_database_creator_001"],
+    "Instagram Graph API": ["instagram_dual_mode_001"],
+    "YouTube Data API": ["youtube_data_api_001"]
+  },
+  "by_use_case": {
+    "email_collection": ["gmail_oauth2_001"],
+    "content_export": ["notion_database_creator_001"],
+    "social_media_collection": ["instagram_dual_mode_001", "youtube_data_api_001"],
+    "content_validation": ["hybrid_ai_validator_001"],
+    "duplicate_prevention": ["state_deduplication_001"]
+  },
+  "by_complexity": {
+    "low": ["state_deduplication_001", "youtube_data_api_001", "rss_feed_parser_001"],
+    "medium": ["gmail_oauth2_001", "notion_database_creator_001", "hybrid_ai_validator_001"],
+    "high": ["instagram_dual_mode_001"]
+  }
+}

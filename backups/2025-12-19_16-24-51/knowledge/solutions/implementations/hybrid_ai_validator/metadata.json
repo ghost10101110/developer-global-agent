@@ -1,0 +1,115 @@
+{
+  "id": "hybrid_ai_validator_001",
+  "name": "Hybrid AI Content Validator",
+  "description": "Cost-optimized content validation using keyword filter (free, 70-80%) + Claude Haiku API for edge cases (cheap, accurate). Validates content relevance to user niche with business value extraction.",
+  "category": "ai_optimization",
+  "tags": ["ai", "validation", "cost-optimization", "claude-haiku", "hybrid", "keyword-filter"],
+  "language": "python",
+  "complexity": "medium",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "niche_validator.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Keyword-based validation (instant, free)",
+    "AI-powered validation via Claude Haiku",
+    "Hybrid mode (keyword + AI fallback)",
+    "User profile matching",
+    "Business value extraction",
+    "Content angle generation",
+    "Confidence scoring",
+    "Cost calculation",
+    "Validation statistics",
+    "Graceful degradation without API key"
+  ],
+
+  "dependencies": [
+    "anthropic>=0.25.0"
+  ],
+
+  "api_info": {
+    "service": "Anthropic Claude Haiku API",
+    "model": "claude-3-5-haiku-20241022",
+    "auth_type": "API Key",
+    "cost": "~$0.0002 per validation (3-5x cheaper than Sonnet)",
+    "rate_limit": "Generous (100k tokens/minute)"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Filter newsletter content by niche relevance",
+      "Validate Instagram post ideas",
+      "Check YouTube video alignment with business",
+      "Screen content for business value",
+      "Extract content angles and hooks",
+      "Cost-effective content curation"
+    ],
+    "when_to_use": "For high-volume content validation with cost optimization",
+    "when_not_to_use": "Without Anthropic API key (falls back to keyword-only)"
+  },
+
+  "implementation_details": {
+    "loc": 439,
+    "classes": [
+      "NicheValidator"
+    ],
+    "public_methods": [
+      "validate(content, method='hybrid')",
+      "print_stats()"
+    ],
+    "validation_methods": [
+      "_keyword_validation() - Free, instant, 70-80% accuracy",
+      "_ai_validation() - Claude Haiku, $0.0002/call, 95%+ accuracy",
+      "_hybrid_validation() - Uses keywords first, AI for edge cases"
+    ]
+  },
+
+  "cost_optimization": {
+    "approach": "Two-tier validation",
+    "keyword_handling": "70-80% of cases (100% free)",
+    "ai_handling": "20-30% edge cases (minimal cost)",
+    "cost_per_1000": "$0.20 for 1000 validations",
+    "savings": "70-80% cheaper than pure AI validation"
+  },
+
+  "reusability_score": 92,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/utils/niche_validator.py",
+        "lines": "1-439",
+        "first_used": "2025-12-01T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "gmail_oauth2_001",
+    "instagram_dual_mode_001",
+    "youtube_data_api_001"
+  ],
+
+  "keywords": [
+    "ai", "validation", "claude", "haiku", "keyword",
+    "filter", "cost-optimization", "hybrid", "content",
+    "relevance", "niche", "business-value", "confidence",
+    "screening", "filtering", "curation"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "rss_feed_parser_001",
+  "name": "RSS Feed Parser with HTML Cleanup",
+  "description": "Collects and parses RSS/Atom feeds from blogs, Medium, Substack with HTML cleanup, deduplication, and content extraction.",
+  "category": "data_collection",
+  "tags": ["rss", "feed", "parser", "blog", "medium", "substack", "html-cleanup"],
+  "language": "python",
+  "complexity": "low",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "rss_collector.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Parse RSS and Atom feeds",
+    "HTML to text conversion",
+    "Content cleanup (remove tags, normalize spacing)",
+    "Metadata extraction (author, published date, links)",
+    "Deduplication by content hash",
+    "Knowledge base integration",
+    "Error handling for invalid feeds",
+    "Configurable result limits",
+    "Feed validation"
+  ],
+
+  "dependencies": [
+    "feedparser>=6.0.0",
+    "beautifulsoup4>=4.9.0"
+  ],
+
+  "api_info": {
+    "service": "None (RSS feeds are public)",
+    "format": "RSS 2.0 / Atom 1.0",
+    "cost": "free",
+    "rate_limit": "depends on feed provider (usually generous)"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Collect blog post inspiration",
+      "Monitor RSS feeds for content trends",
+      "Archive Substack newsletters",
+      "Aggregate Medium articles by topic",
+      "Content research and curation",
+      "Feed-based content pipeline"
+    ],
+    "when_to_use": "To collect from RSS feeds without API authentication",
+    "when_not_to_use": "For content behind paywalls; always respect robots.txt"
+  },
+
+  "implementation_details": {
+    "loc": 180,
+    "classes": [
+      "RSSCollector"
+    ],
+    "public_methods": [
+      "collect_from_feed(feed_url, max_items=20, include_content=True)",
+      "save_to_knowledge_base(items)",
+      "get_items_by_author(author)",
+      "get_items_by_date_range(start_date, end_date)"
+    ]
+  },
+
+  "supported_feeds": [
+    "RSS 2.0",
+    "Atom 1.0",
+    "RSS 1.0 (RDF)",
+    "Any standard feed format"
+  ],
+
+  "reusability_score": 85,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/integrations/rss_parser.py",
+        "lines": "1-180",
+        "first_used": "2025-11-25T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "notion_database_creator_001",
+    "hybrid_ai_validator_001"
+  ],
+
+  "keywords": [
+    "rss", "feed", "parser", "blog", "medium",
+    "substack", "atom", "html", "cleanup",
+    "deduplication", "content", "extraction",
+    "feedparser", "beautifulsoup"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "instagram_dual_mode_001",
+  "name": "Instagram Dual-Mode Collector",
+  "description": "Collects Instagram content using either Graph API (official) or Instagrapi (unofficial scraping). Supports both business accounts and public profile scraping with dual fallback mode.",
+  "category": "api_integration",
+  "tags": ["instagram", "graph-api", "scraping", "social-media", "dual-mode", "fallback"],
+  "language": "python",
+  "complexity": "high",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "instagram_collector.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Instagram Graph API support (official)",
+    "Instagrapi scraping support (unofficial fallback)",
+    "Dual-mode initialization",
+    "Business Manager integration",
+    "Public profile collection",
+    "Engagement metrics (likes, comments, saves, shares)",
+    "Rate limiting and throttling",
+    "Automatic error recovery",
+    "Knowledge base integration",
+    "Multi-source collection"
+  ],
+
+  "dependencies": [
+    "facebook-sdk>=3.0.0",
+    "instagrapi>=2.0.0"
+  ],
+
+  "api_info": {
+    "service": "Instagram Graph API",
+    "version": "v17.0+",
+    "auth_type": "OAuth2 + API Key",
+    "cost": "free (Meta quota limits apply)",
+    "rate_limit": "200 calls/hour for most endpoints"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Collect inspiration from business accounts",
+      "Monitor competitor accounts",
+      "Scrape public profiles for content ideas",
+      "Track Instagram trends",
+      "Analyze engagement metrics",
+      "Archive Instagram posts"
+    ],
+    "when_to_use": "When you need Instagram content with dual API/scraping fallback",
+    "when_not_to_use": "For publishing use official Graph API only; for mass scraping respect rate limits"
+  },
+
+  "implementation_details": {
+    "loc": 550,
+    "classes": [
+      "InstagramCollector",
+      "InstagramPublisher"
+    ],
+    "public_methods": [
+      "collect_from_account(username, count=20)",
+      "get_account_info(username)",
+      "get_posts_with_engagement(username, count=20)",
+      "search_hashtag(hashtag, count=30)"
+    ],
+    "supports": [
+      "Graph API (official, business accounts)",
+      "Instagrapi (unofficial, public profiles)"
+    ]
+  },
+
+  "reusability_score": 85,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/integrations/instagram_api.py",
+        "lines": "1-550",
+        "first_used": "2025-11-25T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "rate_limiting_001",
+    "notion_database_creator_001"
+  ],
+
+  "keywords": [
+    "instagram", "graph-api", "scraping", "social-media",
+    "collection", "engagement", "metrics", "likes",
+    "comments", "dual-mode", "fallback", "business",
+    "account", "instagrapi", "facebook-sdk"
+  ]
+}
