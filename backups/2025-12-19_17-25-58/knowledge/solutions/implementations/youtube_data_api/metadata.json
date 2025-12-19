@@ -1,0 +1,102 @@
+{
+  "id": "youtube_data_api_001",
+  "name": "YouTube Data API Collector",
+  "description": "Collects YouTube videos from channels using official YouTube Data API v3. Includes video search, channel lookup, and statistics extraction with minimal setup.",
+  "category": "api_integration",
+  "tags": ["youtube", "api", "video", "channel", "statistics", "google"],
+  "language": "python",
+  "complexity": "low",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "youtube_collector.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Get channel ID from username/handle",
+    "Collect videos from channel",
+    "Video statistics (views, likes, comments)",
+    "Search videos by keyword",
+    "Published date filtering",
+    "Video description extraction",
+    "Thumbnail URL retrieval",
+    "Error handling and fallbacks",
+    "Configurable result limits"
+  ],
+
+  "dependencies": [
+    "google-api-python-client>=2.0.0"
+  ],
+
+  "api_info": {
+    "service": "YouTube Data API v3",
+    "auth_type": "API Key",
+    "cost": "free (generous daily quota)",
+    "quota": "10,000 units/day (typically 100-300+ videos per day)",
+    "rate_limit": "No strict rate limit, quota-based"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Collect inspiration from YouTube channels",
+      "Monitor video trends in your niche",
+      "Extract video metadata for analysis",
+      "Archive YouTube recommendations",
+      "Track channel growth and engagement",
+      "Content research and curation"
+    ],
+    "when_to_use": "For official, legal YouTube video collection",
+    "when_not_to_use": "For downloading/archiving videos (violates ToS); use official YouTube tools"
+  },
+
+  "implementation_details": {
+    "loc": 200,
+    "classes": [
+      "YouTubeCollector"
+    ],
+    "public_methods": [
+      "get_channel_id_by_username(username)",
+      "get_channel_videos(channel_id, max_results=10, order='date')",
+      "search_videos(query, max_results=10)",
+      "get_video_details(video_id)"
+    ]
+  },
+
+  "reusability_score": 80,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/integrations/youtube_api.py",
+        "lines": "1-200",
+        "first_used": "2025-11-25T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "notion_database_creator_001",
+    "hybrid_ai_validator_001"
+  ],
+
+  "keywords": [
+    "youtube", "google", "api", "video",
+    "channel", "search", "statistics",
+    "views", "likes", "comments", "metadata",
+    "data-api", "v3", "collection"
+  ]
+}

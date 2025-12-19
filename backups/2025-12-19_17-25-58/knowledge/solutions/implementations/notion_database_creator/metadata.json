@@ -1,0 +1,114 @@
+{
+  "id": "notion_database_creator_001",
+  "name": "Notion Database Creator & Exporter",
+  "description": "Save collected inspirations (newsletters, Instagram posts, YouTube videos) to Notion database with full metadata, engagement metrics, and validation results. Includes duplicate detection and batch operations.",
+  "category": "api_integration",
+  "tags": ["notion", "database", "export", "api", "content-management", "batch-operations"],
+  "language": "python",
+  "complexity": "medium",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "notion_saver.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Save email inspirations with metadata",
+    "Save Instagram posts with engagement data",
+    "Save YouTube videos with statistics",
+    "Duplicate detection by title and source",
+    "Retrieve latest items from source",
+    "Batch operations with error handling",
+    "Rich text formatting and blocks",
+    "Text truncation for Notion limits",
+    "Date parsing (RFC 2822 and ISO formats)",
+    "Engagement metrics tracking"
+  ],
+
+  "dependencies": [
+    "notion-client>=2.0.0"
+  ],
+
+  "api_info": {
+    "service": "Notion API",
+    "version": "2022-06-28",
+    "auth_type": "Integration Token",
+    "cost": "free (Notion database limits apply)",
+    "rate_limit": "3 requests/second per integration"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Save email newsletter inspirations",
+      "Export Instagram posts to idea database",
+      "Archive YouTube video recommendations",
+      "Create content idea repository",
+      "Track content sources and engagement",
+      "Manage inspiration workflow"
+    ],
+    "when_to_use": "When you want to save collected content to a Notion database for curation and future reference",
+    "when_not_to_use": "For real-time streaming use webhooks; for very large batches (1000+) consider pagination"
+  },
+
+  "implementation_details": {
+    "loc": 908,
+    "classes": [
+      "NotionInspirationSaver"
+    ],
+    "public_methods": [
+      "save_email_inspiration(email, validation, status='💡 Idea')",
+      "save_instagram_inspiration(post, validation, status='💡 Idea')",
+      "save_youtube_inspiration(video, validation, status='💡 Idea')",
+      "check_duplicate(title, source_type)",
+      "get_latest_from_source(source_type, source_name=None)",
+      "has_source_items(source_type, source_name=None)"
+    ],
+    "private_methods": [
+      "_parse_sender(sender)",
+      "_split_text(text, max_length)",
+      "_score_to_rating(score)",
+      "_parse_email_date(date_str)",
+      "_parse_iso_date(date_str)",
+      "_truncate_text(text, max_length)"
+    ]
+  },
+
+  "reusability_score": 90,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/integrations/notion_inspirations.py",
+        "lines": "1-908",
+        "first_used": "2025-11-22T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "gmail_oauth2_001",
+    "instagram_dual_mode_001",
+    "youtube_data_api_001"
+  ],
+
+  "keywords": [
+    "notion", "database", "export", "save", "content",
+    "inspiration", "metadata", "engagement", "email",
+    "instagram", "youtube", "batch", "duplicate",
+    "api", "integration", "rich-text", "markdown"
+  ]
+}

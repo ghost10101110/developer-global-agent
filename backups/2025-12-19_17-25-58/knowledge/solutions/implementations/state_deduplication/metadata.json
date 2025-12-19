@@ -1,0 +1,121 @@
+{
+  "id": "state_deduplication_001",
+  "name": "State-Based Deduplication System",
+  "description": "Track last-processed date/message for each data source to prevent duplicate API calls and processing. Lightweight JSON-based state management with sender tracking.",
+  "category": "data_management",
+  "tags": ["deduplication", "state-tracking", "json", "newsletter", "email", "incremental"],
+  "language": "python",
+  "complexity": "low",
+  "version": "1.0.0",
+
+  "files": {
+    "implementation": "newsletter_state.py",
+    "readme": "README.md",
+    "examples": "usage_examples.py"
+  },
+
+  "features": [
+    "Track last processed date per sender",
+    "Store message IDs and subject lines",
+    "JSON-based persistent storage",
+    "Automatic file creation/initialization",
+    "Per-sender state management",
+    "Total processed count tracking",
+    "Subject history (last 5)",
+    "Check if email should be processed",
+    "Count new emails",
+    "State summary printing"
+  ],
+
+  "dependencies": [
+    "pathlib (stdlib)",
+    "json (stdlib)",
+    "datetime (stdlib)"
+  ],
+
+  "api_info": {
+    "service": "None (local file-based)",
+    "storage": "JSON file",
+    "cost": "free",
+    "rate_limit": "unlimited"
+  },
+
+  "usage_context": {
+    "use_cases": [
+      "Prevent duplicate email processing",
+      "Incremental data collection",
+      "Track last collection per source",
+      "Newsletter state management",
+      "Multi-source synchronization",
+      "Resumable data pipelines"
+    ],
+    "when_to_use": "To prevent duplicate processing across multiple runs",
+    "when_not_to_use": "For distributed/multi-process systems (use database instead)"
+  },
+
+  "implementation_details": {
+    "loc": 268,
+    "classes": [
+      "None (module-level functions)"
+    ],
+    "public_functions": [
+      "load_newsletter_state()",
+      "save_newsletter_state(state)",
+      "get_sender_state(sender_email)",
+      "get_last_processed_date(sender_email)",
+      "update_newsletter_state(sender_email, email_data)",
+      "should_process_email(sender_email, email_date)",
+      "get_new_emails_count(sender_email, all_emails)",
+      "print_state_summary()"
+    ]
+  },
+
+  "state_structure": {
+    "version": "Version number",
+    "last_updated": "Last update timestamp",
+    "senders": {
+      "sender_email@example.com": {
+        "first_processed": "ISO datetime",
+        "last_processed_date": "ISO datetime",
+        "last_message_id": "Email message ID",
+        "total_processed": "Count of emails processed",
+        "last_subjects": ["List of last 5 subjects"]
+      }
+    }
+  },
+
+  "reusability_score": 88,
+  "extraction_metadata": {
+    "extracted_from": "/Users/adrianmagiera/Documents/ai-team/_demo/AI Social Media Manager",
+    "extraction_date": "2025-12-18T00:00:00Z",
+    "extractor": "manual_extraction",
+    "approved_by": "system",
+    "commit_sha": "global_kb_setup"
+  },
+
+  "usage_stats": {
+    "used_in_projects": [
+      {
+        "project_id": "ai-social-media-manager",
+        "project_name": "AI Social Media Manager",
+        "file_path": "src/utils/newsletter_state.py",
+        "lines": "1-268",
+        "first_used": "2025-11-20T00:00:00Z",
+        "status": "active"
+      }
+    ],
+    "total_reuses": 1,
+    "last_used": "2025-12-18T00:00:00Z"
+  },
+
+  "related_solutions": [
+    "gmail_oauth2_001"
+  ],
+
+  "keywords": [
+    "deduplication", "state", "tracking", "json",
+    "newsletter", "email", "incremental", "last-processed",
+    "duplicate-prevention", "sender", "date", "message-id",
+    "file-based", "persistent", "local-storage"
+  ]
+}
